@@ -28,8 +28,7 @@ export default function ForgotPasswordPage({
     setSuccessMessage(null);
 
     try {
-      const apiUrl = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:4000';
-      const res = await fetch(`${apiUrl}/api/auth/forgot-password`, {
+      const res = await fetch('/api/auth/forgot-password', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email: email.trim() }),
@@ -139,7 +138,7 @@ export default function ForgotPasswordPage({
                   required
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  placeholder="test@i-bnb.com"
+                  placeholder="name@fixngo.ae"
                   className="w-full px-4 py-3 pl-10 rounded-xl border border-line bg-white text-ink text-sm font-medium focus:outline-none focus:ring-2 focus:ring-signal-orange focus:border-transparent transition min-h-[44px]"
                 />
                 <Mail className="w-4 h-4 text-slate absolute left-3.5 top-1/2 -translate-y-1/2" />

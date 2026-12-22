@@ -18,7 +18,11 @@ export default function HomePage({ params: { locale } }: { params: { locale: str
       <div className="max-w-3xl mx-auto bg-white rounded-3xl border border-line shadow-xl p-8 text-center">
         {/* Logo and tagline */}
         <h1 className="text-3xl font-extrabold mb-4">FIX<span className="text-signal-orange">nGO</span></h1>
-        <p className="text-lg text-slate-600 mb-6">Maintenance, rentals and field teams in one app</p>
+        <p className="text-lg text-slate-600 mb-6">
+          {isArabic
+            ? 'الصيانة والتأجير والفرق الميدانية في تطبيق واحد'
+            : 'Maintenance, rentals and field teams in one app'}
+        </p>
 
         {/* Buttons */}
         <div className="flex flex-col space-y-4">

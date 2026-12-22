@@ -9,8 +9,8 @@
  * 6. Customer subroutes (/app/bookings, /app/shop, /app/account)
  */
 
-import { chromium } from '@playwright/test';
-import type { Browser, Page } from '@playwright/test';
+import { chromium } from 'playwright';
+import type { Browser, Page } from 'playwright';
 
 const BASE_URL = process.env.TEST_BASE_URL || 'http://localhost:3000';
 

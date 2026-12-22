@@ -35,6 +35,13 @@ export function AppNavbar({ locale }: AppNavbarProps) {
 
   const isArabic = locale === 'ar';
 
+  // Mobile portals (/app and /tech) render their own dedicated top bars and bottom navs
+  const segments = (pathname || '').split('/').filter(Boolean);
+  const portalSegment = segments[1];
+  if (portalSegment === 'app' || portalSegment === 'tech') {
+    return null;
+  }
+
   return (
     <header className="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-line shadow-xs">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
